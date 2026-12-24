@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "watching": {
     "8058.T": {
       "name": "三菱商事",
@@ -17,8 +17,8 @@
         "bbw_pctile": 2,
         "atr_ratio": 0.79
       },
-      "last_close": 5135,
-      "last_checked": "2026-12-22"
+      "last_close": 5107,
+      "last_checked": "2026-12-23"
     }
   },
   "archived": {}
